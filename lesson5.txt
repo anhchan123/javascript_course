@@ -1,0 +1,35 @@
+html
+
+head
+
+title
+
+meta
+
+link
+
+script
+
+body
+
+Các thẻ hiển thị nội dung:
+
+div
+
+p
+
+h1, h2, …
+
+img
+
+a
+
+ul, li
+
+table
+
+form, input, button
+
+v.v.
+
+DOM tổ chức theo dạng cây (tree), tron
